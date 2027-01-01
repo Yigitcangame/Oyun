@@ -2,5 +2,6 @@
  {"kod":"HOSGELDIN","para":50000,"son":"2027-01-31"},
  {"kod":"250AL","para":250000,"son":"2027-01-31"},
  {"kod":"YILBASI","para":3000000,"son":"2027-01-31"},
- {"kod":"RAMPA","para":500000,"son":"2027-01-31"}
+ {"kod":"RAMPA","para":500000,"son":"2027-01-31"},
+ {"kod":"UTKUŞ","para":0,"reset":true,"son":"2027-01-31"}
 ]
